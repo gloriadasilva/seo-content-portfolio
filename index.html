@@ -429,7 +429,7 @@
         <img class="shot" src="virtual-bank-account.png" alt="Google search results for virtual bank account in nigeria">
         <div class="card-body">
           <h3>7 Best Virtual Bank Accounts</h3>
-          <div class="tags"><span class="tag">Published</span><span class="tag">Ghostwritten</span></div>
+          <div class="tags"><span class="tag">Guest Post</span><span class="tag">Ghostwritten</span></div>
           <div class="outcome">Ranks <span class="rank">#1</span> for its primary keyword, "virtual bank account in nigeria."</div>
         </div>
       </a>
@@ -553,9 +553,10 @@
     <h2>Need content that turns product value into sales?</h2>
     <p>I write fintech and SEO content that gets found, gets read, and gets people to act. Let's talk about your next piece.</p>
     <div class="contact-links">
-      <a class="primary" href="mailto:YOUR-EMAIL-HERE">Email me</a>
-      <a href="https://wa.me/YOUR-NUMBER-HERE" target="_blank">Chat on WhatsApp</a>
-      <a href="https://linkedin.com/in/YOUR-LINKEDIN-HERE" target="_blank">LinkedIn</a>
+      <a class="primary" href="mailto:glotejuosho@gmail.com" data-copy="glotejuosho@gmail.com">Copy email address</a>
+      <a href="https://wa.me/2347069964765" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a href="tel:+2347069964765" data-copy="+2347069964765">Copy number</a>
+      <a href="https://www.linkedin.com/in/gloria-tejuosho-0547012a7/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
 
@@ -585,6 +586,22 @@
   if (long) long.textContent = plural(months, "month") + " and " + plural(days, "day");
   if (short) short.textContent = months + "mo " + days + "d";
 })();
+</script>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (link) {
+  var label = link.textContent;
+
+  link.addEventListener('click', function (event) {
+    event.preventDefault();
+
+    navigator.clipboard.writeText(link.dataset.copy).then(function () {
+      link.textContent = 'Copied!';
+      setTimeout(function () { link.textContent = label; }, 2000);
+    }).catch(function () {
+      link.textContent = link.dataset.copy; // show it so they can copy manually
+    });
+  });
+});
 </script>
 </body>
 </html>
